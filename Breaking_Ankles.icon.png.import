@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://h3tr3xgt8ix7"
-path="res://.godot/imported/Breaking_Ankles.icon.png-2d688b19b39e85eaa67411caf396412e.ctex"
+uid="uid://dki8v85a3ulyd"
+path="res://.godot/imported/Breaking_Ankles.icon.png-2b14e89ffab67ea977257c41dbbb3b73.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://breaking-ankles-web/Breaking_Ankles.icon.png"
-dest_files=["res://.godot/imported/Breaking_Ankles.icon.png-2d688b19b39e85eaa67411caf396412e.ctex"]
+source_file="res://Breaking_Ankles.icon.png"
+dest_files=["res://.godot/imported/Breaking_Ankles.icon.png-2b14e89ffab67ea977257c41dbbb3b73.ctex"]
 
 [params]
 

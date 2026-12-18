@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://k1iab5x1nqlo"
-path="res://.godot/imported/Breaking_Ankles.apple-touch-icon.png-77a4f8352b3820c986fab6731b3d6798.ctex"
+uid="uid://cos0f3k46r4l4"
+path="res://.godot/imported/Breaking_Ankles.apple-touch-icon.png-04b72bc4b3d654882e0b1bd360053148.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://breaking-ankles-web/Breaking_Ankles.apple-touch-icon.png"
-dest_files=["res://.godot/imported/Breaking_Ankles.apple-touch-icon.png-77a4f8352b3820c986fab6731b3d6798.ctex"]
+source_file="res://Breaking_Ankles.apple-touch-icon.png"
+dest_files=["res://.godot/imported/Breaking_Ankles.apple-touch-icon.png-04b72bc4b3d654882e0b1bd360053148.ctex"]
 
 [params]
 

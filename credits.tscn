@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c3sc6rqic4ebv"]
+
+[ext_resource type="Script" uid="uid://ex3nhk4qim5p" path="res://control.gd" id="1_nm7lk"]
+
+[sub_resource type="SystemFont" id="SystemFont_c1t8d"]
+
+[node name="Control" type="Control" unique_id=1930144997]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nm7lk")
+
+[node name="intructions" type="Label" parent="." unique_id=1927485209]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 24.0
+offset_right = 1042.0
+offset_bottom = 489.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_c1t8d")
+theme_override_font_sizes/font_size = 35
+text = "CREDITS
+
+Kenzo Wang - Every pixel and letter of code
+Google - Images
+TikTok - Noises
+
+Special thanks to:
+Dev Shankar
+Alexis Sabido <- advertised this game lol
+Michalis Telfer"
+horizontal_alignment = 1
+
+[node name="Exit" type="Node" parent="." unique_id=1325481044]
+
+[node name="MarginContainer" type="MarginContainer" parent="Exit" unique_id=197744851]
+offset_left = 314.0
+offset_top = 585.0
+offset_right = 814.0
+offset_bottom = 695.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Exit/MarginContainer" unique_id=1610819443]
+layout_mode = 2
+
+[node name="Exit" type="Button" parent="Exit/MarginContainer/VBoxContainer" unique_id=1989107331]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Exit"
+
+[connection signal="pressed" from="Exit/MarginContainer/VBoxContainer/Exit" to="." method="_on_exit3_pressed"]

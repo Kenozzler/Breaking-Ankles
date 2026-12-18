@@ -1,0 +1,290 @@
+[gd_scene format=3 uid="uid://de1ykwu85sdlx"]
+
+[ext_resource type="Script" uid="uid://bufn1yxfvdhnh" path="res://shop.gd" id="1_e7rdd"]
+[ext_resource type="Texture2D" uid="uid://8x7ovxetqr3n" path="res://game/pngtree-d-illustration-of-a-shop-with-fashion-items-shoes-accessories-and-image_3853738.jpg" id="2_jtxfs"]
+[ext_resource type="AudioStream" uid="uid://cbjqxltt4q18c" path="res://game/Local Forecast - Elevator.mp3.ogg" id="3_blqjs"]
+[ext_resource type="Script" uid="uid://b87lhrbaxhvpe" path="res://SkinButton.gd" id="3_fgaav"]
+[ext_resource type="Texture2D" uid="uid://bexwvi828tvas" path="res://skins/default.webp" id="4_6lah5"]
+[ext_resource type="Texture2D" uid="uid://mhrc4km88go6" path="res://skins/crip.png" id="5_p5a0g"]
+[ext_resource type="Texture2D" uid="uid://bm0dht3xynujg" path="res://skins/ishowspeed.jpg" id="6_xqmyw"]
+[ext_resource type="Texture2D" uid="uid://bdctbg6s1ulaf" path="res://skins/ptsd.webp" id="7_sw5c6"]
+[ext_resource type="Texture2D" uid="uid://csun6dlchlkvs" path="res://skins/rotationplatsy.webp" id="8_msgp6"]
+[ext_resource type="Texture2D" uid="uid://db0ov8niyfnhw" path="res://skins/clark.jpeg" id="9_gldgk"]
+[ext_resource type="Texture2D" uid="uid://bqrjs27gmwwrv" path="res://skins/naoya.jpg" id="10_763b7"]
+[ext_resource type="Texture2D" uid="uid://cedm50surh5av" path="res://skins/eminem.jpg" id="11_jtxfs"]
+[ext_resource type="Texture2D" uid="uid://ct5cxetvgt470" path="res://skins/lebron.jpg" id="12_tuxin"]
+[ext_resource type="Texture2D" uid="uid://ufglhmby487c" path="res://skins/ragebait.jpg" id="13_8lh4o"]
+[ext_resource type="Texture2D" uid="uid://bs8akkov2ngav" path="res://skins/heisenberger.jpg" id="14_il0eq"]
+[ext_resource type="Script" uid="uid://sieirg1e8bxb" path="res://SkinDisplay.gd" id="16_763b7"]
+[ext_resource type="Script" uid="uid://cs5kyw68ur5tl" path="res://LifetimeJukes.gd" id="17_jtxfs"]
+
+[sub_resource type="SystemFont" id="SystemFont_e7rdd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gldgk"]
+radius = 27.018513
+
+[node name="Shop" type="Control" unique_id=1097483258]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e7rdd")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1272310680]
+position = Vector2(606.00006, 321.0126)
+scale = Vector2(2.006994, 1.8273683)
+texture = ExtResource("2_jtxfs")
+
+[node name="title" type="Label" parent="." unique_id=1284822418]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 528.3553
+offset_bottom = 169.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_e7rdd")
+theme_override_font_sizes/font_size = 35
+text = "THE SHOP
+Go get something idk"
+
+[node name="Exit" type="Button" parent="." unique_id=556531230]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 584.0
+offset_right = 154.0
+offset_bottom = 637.0
+theme_override_font_sizes/font_size = 32
+text = "Exit"
+
+[node name="SkinsSection" type="Panel" parent="." unique_id=1784853630]
+visible = false
+layout_mode = 0
+offset_left = 252.0
+offset_top = 420.0
+offset_right = 1066.0
+offset_bottom = 639.0
+
+[node name="levels" type="Node2D" parent="SkinsSection" unique_id=2019299050]
+position = Vector2(-810, -10)
+
+[node name="skin 1" type="Button" parent="SkinsSection" unique_id=1308254311 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 17.0
+offset_right = 206.0
+offset_bottom = 70.0
+text = "Default - Free"
+script = ExtResource("3_fgaav")
+price = 0
+skin_texture = ExtResource("4_6lah5")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 2" type="Button" parent="SkinsSection" unique_id=784325228 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 17.0
+offset_right = 406.0
+offset_bottom = 70.0
+text = "Crippled - 2500 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 1
+price = 2500
+skin_texture = ExtResource("5_p5a0g")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 3" type="Button" parent="SkinsSection" unique_id=235447647 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 17.0
+offset_right = 606.0
+offset_bottom = 70.0
+text = "Speed - 5000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 2
+price = 5000
+skin_texture = ExtResource("6_xqmyw")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 4" type="Button" parent="SkinsSection" unique_id=95889393 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 618.0
+offset_top = 17.0
+offset_right = 806.0
+offset_bottom = 70.0
+text = "PTSD - 7500 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 3
+price = 7500
+skin_texture = ExtResource("7_sw5c6")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 5" type="Button" parent="SkinsSection" unique_id=956391316 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 81.0
+offset_right = 206.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 13
+text = "Rotationplasty - 10000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 4
+price = 10000
+skin_texture = ExtResource("8_msgp6")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 6" type="Button" parent="SkinsSection" unique_id=688729180 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 81.0
+offset_right = 406.0
+offset_bottom = 134.0
+text = "Clark - 15000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 5
+price = 15000
+skin_texture = ExtResource("9_gldgk")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 7" type="Button" parent="SkinsSection" unique_id=620730347 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 81.0
+offset_right = 606.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 14
+text = "Naoya Zenin - 20000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 6
+price = 20000
+skin_texture = ExtResource("10_763b7")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 8" type="Button" parent="SkinsSection" unique_id=1201282928 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 618.0
+offset_top = 81.0
+offset_right = 806.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 14
+text = "\"Slim Shady\" - 35000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 7
+price = 35000
+skin_texture = ExtResource("11_jtxfs")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 9" type="Button" parent="SkinsSection" unique_id=836648437 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 145.0
+offset_right = 206.0
+offset_bottom = 198.0
+text = "LeBron - 50000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 8
+price = 50000
+skin_texture = ExtResource("12_tuxin")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 10" type="Button" parent="SkinsSection" unique_id=949036237 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 145.0
+offset_right = 406.0
+offset_bottom = 198.0
+text = "Ragebait - 75000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 9
+price = 75000
+skin_texture = ExtResource("13_8lh4o")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="skin 11" type="Button" parent="SkinsSection" unique_id=554848848 node_paths=PackedStringArray("skin_display")]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 145.0
+offset_right = 606.0
+offset_bottom = 198.0
+theme_override_font_sizes/font_size = 14
+text = "Heisenberg - 100000 Jukes"
+script = ExtResource("3_fgaav")
+skin_id = 10
+price = 100000
+skin_texture = ExtResource("14_il0eq")
+skin_display = NodePath("../../CharacterBody2D/SkinDisplay")
+
+[node name="displayjukes" type="Label" parent="." unique_id=797989344]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="elmusic" type="AudioStreamPlayer2D" parent="." unique_id=560850027]
+stream = ExtResource("3_blqjs")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1002847114]
+layout_mode = 0
+offset_left = 1008.0
+offset_top = 16.0
+offset_right = 1139.0
+offset_bottom = 126.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=558427971]
+layout_mode = 2
+
+[node name="Skins" type="Button" parent="MarginContainer/VBoxContainer" unique_id=606026124]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Skins"
+
+[node name="Abilities" type="Button" parent="MarginContainer/VBoxContainer" unique_id=486289342]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Abilities"
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=735249322]
+position = Vector2(0, -1)
+
+[node name="Polygon2D" type="Polygon2D" parent="CharacterBody2D" unique_id=1094366004]
+position = Vector2(549, 325)
+color = Color(0.34954718, 0.6299168, 1, 1)
+polygon = PackedVector2Array(6, -12, 2, -7, -1, 0, -2, 7, -1, 14, 2, 21, 6, 26, 11, 30, 18, 33, 25, 34, 32, 33, 39, 30, 44, 26, 49, 20, 51, 14, 52, 7, 51, 0, 49, -6, 44, -12, 39, -16, 33, -19, 25, -20, 18, -19, 11, -16)
+uv = PackedVector2Array(-4, -32, -3, 35, 52, 35, 52, -35)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1719657500]
+position = Vector2(574, 332)
+shape = SubResource("CircleShape2D_gldgk")
+
+[node name="SkinDisplay" type="Sprite2D" parent="CharacterBody2D" unique_id=1560314359]
+position = Vector2(574, 332)
+script = ExtResource("16_763b7")
+skins = Array[Texture2D]([ExtResource("4_6lah5"), ExtResource("5_p5a0g"), ExtResource("6_xqmyw"), ExtResource("7_sw5c6"), ExtResource("8_msgp6"), ExtResource("9_gldgk"), ExtResource("10_763b7"), ExtResource("11_jtxfs"), ExtResource("12_tuxin"), ExtResource("13_8lh4o"), ExtResource("14_il0eq")])
+
+[node name="LifetimeJukes" type="Label" parent="." unique_id=1384164917]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 222.0
+offset_right = 60.0
+offset_bottom = 267.0
+theme_override_font_sizes/font_size = 32
+script = ExtResource("17_jtxfs")
+
+[node name="note to self" type="Label" parent="." unique_id=2122346816]
+layout_mode = 0
+offset_left = 501.0
+offset_top = 246.0
+offset_right = 1013.3553
+offset_bottom = 399.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_e7rdd")
+theme_override_font_sizes/font_size = 35
+text = "Preview!"
+
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Skins" to="." method="_on_skins_pressed"]

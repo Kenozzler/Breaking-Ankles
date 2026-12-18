@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://brjuqgqjwvcbm"]
+
+[ext_resource type="Script" uid="uid://b3kivw5exw6a3" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://tmcsrorj2ig3" path="res://images/6772lw (2).webp" id="2_mae5d"]
+[ext_resource type="Texture2D" uid="uid://cwbnhhj1sc82w" path="res://images/Screenshot 2026-12-13 153149.png" id="3_4hy44"]
+[ext_resource type="AudioStream" uid="uid://citxulmqxep2e" path="res://game/he took a bite of a boneless wing (FULL VERSION).mp3" id="4_4hy44"]
+
+[node name="Menu" type="Control" unique_id=201650954]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="Photo" type="Node" parent="." unique_id=742717546]
+
+[node name="TextureRect" type="TextureRect" parent="Photo" unique_id=1018154518]
+offset_left = -6.0
+offset_top = 68.0
+offset_right = 2330.0
+offset_bottom = 1226.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_mae5d")
+
+[node name="MarginContainer" type="MarginContainer" parent="Photo" unique_id=1732801028]
+offset_left = 330.0
+offset_top = 250.0
+offset_right = 830.0
+offset_bottom = 351.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Photo/MarginContainer" unique_id=257923834]
+layout_mode = 2
+
+[node name="Play" type="Button" parent="Photo/MarginContainer/VBoxContainer" unique_id=203373801]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Play"
+
+[node name="Skins" type="Button" parent="Photo/MarginContainer/VBoxContainer" unique_id=1724603808]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Skins & Abilities"
+
+[node name="Instructions" type="Button" parent="Photo/MarginContainer/VBoxContainer" unique_id=1224916032]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Instructions"
+
+[node name="Credits" type="Button" parent="Photo/MarginContainer/VBoxContainer" unique_id=852320799]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Credits"
+
+[node name="Titlecard" type="Node" parent="." unique_id=1304633380]
+
+[node name="TextureRect" type="TextureRect" parent="Titlecard" unique_id=1110256784]
+offset_left = -48.0
+offset_top = -23.999998
+offset_right = 1086.0
+offset_bottom = 113.0
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("3_4hy44")
+
+[node name="Version" type="Node" parent="." unique_id=1372959132]
+
+[node name="version" type="Label" parent="Version" unique_id=1351660895]
+offset_left = 1095.0
+offset_top = 619.0
+offset_right = 1146.0
+offset_bottom = 642.0
+text = "V 1.0.0"
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=866994650]
+stream = ExtResource("4_4hy44")
+volume_db = 11.229
+
+[connection signal="pressed" from="Photo/MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Photo/MarginContainer/VBoxContainer/Skins" to="." method="_on_skins_pressed"]
+[connection signal="pressed" from="Photo/MarginContainer/VBoxContainer/Instructions" to="." method="_on_instructions_pressed"]
+[connection signal="pressed" from="Photo/MarginContainer/VBoxContainer/Credits" to="." method="_on_credits_pressed"]
